@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-size: 14px;
+}
+
+a{
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+}
+
+.parent {
+    min-height: 40vh;
+    margin: 10px;
+    border: 2px solid red;
+
+    display: grid; /* Initializes the grid properties to the element */
+    grid-template-columns: [first]1fr [second]2fr [third]1fr; /* Defines the number and width of the columns (using units like px, %, or fr - fraction unit), the number of values defines the number or columns. */ /* We can also give the columns or rows names with [] */
+    grid-template-rows: 150px auto auto 150px auto; /* Defines the number and width of the rows (using units like px, %, or fr - fraction unit), the number of values defines the number or rows. */ 
+    /* place-items: center; Shorthand for align-items: center; and justify-items: center; */
+    gap: 10px;
+}
+
+.item {
+    min-width: 90px;
+    height: 100px;
+    background-color: blueviolet;
+    color: yellow;
+    font-size: 25px;
+}
+
+#item-4 {
+    grid-column: first/third; /* Specifies where a cell starts and ends within the columns. Shorthand for: grid-column-start: first; grid-column-end: third; */
+}
+
+#item-8 {
+    grid-row: 2/3; /* Specifies the vertical start and end position of a grid cell. */
+}
+
+#item-7 {
+    justify-self: center; /* Aligns the grid item horizontally within its grid cell */
+}
+
+#item-6 {
+    align-self: end; /* Aligns the grid item vertically within its grid cell */
+}
