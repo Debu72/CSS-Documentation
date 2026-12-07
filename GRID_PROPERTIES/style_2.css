@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    font-size: 14px;
+}
+
+a{
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+    display: block;
+    width: fit-content;
+    margin: 20px auto;
+}
+
+.parent {
+    min-height: 40vh;
+    margin: 10px;
+    border: 2px solid red;
+
+    display: grid;
+    grid-template-areas: "nav nav nav"
+                         "side article article"
+                         "footer footer footer";
+    gap: 10px;
+}
+
+.item{
+    min-width: 90px;
+    height: 100px;
+    color: yellow;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+#item-1{
+    grid-area: nav;
+    background-color: lightpink;
+}
+
+#item-2{
+    grid-area: side;
+    background-color: lightgrey;
+}
+
+#item-3{
+    grid-area: article;
+    background-color: lightcoral;
+}
+
+#item-4{
+    grid-area: footer;
+    background-color: lawngreen;
+}

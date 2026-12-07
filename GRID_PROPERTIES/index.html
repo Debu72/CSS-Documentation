@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Properties</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1>Grid</h1>
+    <p>Grid is a two-dimensional layout system that allows to control both columns and rows simultaneously.</p>
+    <div class="parent">
+        <div class="item">1<br>
+            <p>The column is named [first] which takes 1fr width </p>
+        </div>
+        <div class="item">2<br>
+            <p>
+                The column is named [second] which takes 2fr width
+            </p>
+        </div>
+        <div class="item">3<br>
+            <p>
+                The column is named [third] which takes 1fr width
+            </p>
+        </div>
+        <div class="item" id="item-4">4<br>
+            <p>With the grid-column property this cell now takes the full width from first to third</p>
+        </div>
+        <div class="item">5</div>
+        <div class="item" id="item-6">6<br>
+            <p>
+                This cell has been put to center with justify-self: center.
+            </p>
+        </div>
+        <div class="item" id="item-7">7<br>
+            <p>This cell has been put to center with justify-self: center. However it's width adapts with the content to
+                keep this cell center.</p>
+        </div>
+        <div class="item" id="item-8">8<br>
+            <p>With the grid-row this cell is put to take row from 2-3. These properties override their original
+                position</p>
+        </div>
+        <div class="item">9</div>
+        <div class="item">10</div>
+    </div>
+
+    <a href="page_2.html">Page 2: Grid Template Area Properties</a>
+</body>
+
+</html>
